@@ -124,5 +124,10 @@ class OdooModel
         }
         return true;
     }
+
+    protected static function getClient(): Odoo
+    {
+        return self::$odoo;
+    }
 }
 
